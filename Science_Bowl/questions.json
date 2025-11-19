@@ -1,0 +1,1062 @@
+[
+  {
+    "question": "BIOLOGY Short Answer: During oxidative phosphorylation, approximately how many ATP molecules are produced per NADH molecule that enters the electron transport chain?",
+    "answer": "2.5 or 3",
+    "type": "toss-up",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "BIOLOGY Multiple Choice: Which of the following enzymes catalyzes the rate-limiting step of glycolysis? W) Hexokinase X) Phosphofructokinase Y) Pyruvate kinase Z) Aldolase",
+    "answer": "X",
+    "type": "toss-up",
+    "multiple_choice": true,
+    "choices": {
+      "W": "Hexokinase",
+      "X": "Phosphofructokinase",
+      "Y": "Pyruvate kinase",
+      "Z": "Aldolase"
+    }
+  },
+  {
+    "question": "BIOLOGY Short Answer: What is the term for the minimum number of individuals needed to maintain genetic diversity in a population?",
+    "answer": "Minimum viable population",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "BIOLOGY Short Answer: In DNA replication, which enzyme is responsible for removing RNA primers and replacing them with DNA nucleotides?",
+    "answer": "DNA polymerase I or Pol I",
+    "type": "toss-up",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "BIOLOGY Multiple Choice: The Hardy-Weinberg equilibrium assumes which of the following? W) Random mating only X) Large population size only Y) No mutation, migration, or selection Z) All of these conditions",
+    "answer": "Z",
+    "type": "toss-up",
+    "multiple_choice": true,
+    "choices": {
+      "W": "Random mating only",
+      "X": "Large population size only",
+      "Y": "No mutation, migration, or selection",
+      "Z": "All of these conditions"
+    }
+  },
+  {
+    "question": "BIOLOGY Short Answer: What is the approximate resting membrane potential of a typical neuron in millivolts?",
+    "answer": "-70 millivolts or -70 mV",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "BIOLOGY Short Answer: What regulatory protein, when mutated in over 50% of human cancers, is known as the 'guardian of the genome'?",
+    "answer": "p53",
+    "type": "toss-up",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "BIOLOGY Short Answer: During which phase of mitosis do sister chromatids separate and move to opposite poles of the cell?",
+    "answer": "Anaphase",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "BIOLOGY Multiple Choice: Which structure in the chloroplast contains the light-dependent reactions of photosynthesis? W) Stroma X) Thylakoid membrane Y) Outer membrane Z) Intermembrane space",
+    "answer": "X",
+    "type": "toss-up",
+    "multiple_choice": true,
+    "choices": {
+      "W": "Stroma",
+      "X": "Thylakoid membrane",
+      "Y": "Outer membrane",
+      "Z": "Intermembrane space"
+    }
+  },
+  {
+    "question": "BIOLOGY Short Answer: What is the name of the phenomenon where heterozygotes have higher fitness than either homozygote?",
+    "answer": "Heterozygote advantage or overdominance",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "CHEMISTRY Short Answer: Calculate the pH of a 0.01 molar solution of hydrochloric acid.",
+    "answer": "2",
+    "type": "toss-up",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "CHEMISTRY Multiple Choice: Which of the following molecules exhibits sp3d2 hybridization? W) SF6 X) PCl5 Y) BF3 Z) CH4",
+    "answer": "W",
+    "type": "toss-up",
+    "multiple_choice": true,
+    "choices": {
+      "W": "SF6",
+      "X": "PCl5",
+      "Y": "BF3",
+      "Z": "CH4"
+    }
+  },
+  {
+    "question": "CHEMISTRY Short Answer: What is the oxidation state of chromium in the dichromate ion, Cr2O7 2-?",
+    "answer": "+6 or 6",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "CHEMISTRY Short Answer: According to the Nernst equation, what is the relationship between cell potential and the concentration of reactants and products?",
+    "answer": "Cell potential depends on the natural log of the reaction quotient",
+    "type": "toss-up",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "CHEMISTRY Multiple Choice: Which of the following best describes the second law of thermodynamics? W) Energy is conserved X) Entropy of the universe increases Y) Heat flows from cold to hot Z) Matter cannot be created",
+    "answer": "X",
+    "type": "toss-up",
+    "multiple_choice": true,
+    "choices": {
+      "W": "Energy is conserved",
+      "X": "Entropy of the universe increases",
+      "Y": "Heat flows from cold to hot",
+      "Z": "Matter cannot be created"
+    }
+  },
+  {
+    "question": "CHEMISTRY Short Answer: What is the electron configuration of the copper(II) ion?",
+    "answer": "1s2 2s2 2p6 3s2 3p6 3d9 or [Ar] 3d9",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "CHEMISTRY Short Answer: In the Haber process for ammonia synthesis, what catalyst is typically used?",
+    "answer": "Iron or Fe",
+    "type": "toss-up",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "CHEMISTRY Short Answer: What is the term for the minimum energy required for a chemical reaction to occur?",
+    "answer": "Activation energy",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "CHEMISTRY Multiple Choice: Which quantum number determines the shape of an atomic orbital? W) Principal X) Angular momentum Y) Magnetic Z) Spin",
+    "answer": "X",
+    "type": "toss-up",
+    "multiple_choice": true,
+    "choices": {
+      "W": "Principal",
+      "X": "Angular momentum",
+      "Y": "Magnetic",
+      "Z": "Spin"
+    }
+  },
+  {
+    "question": "CHEMISTRY Short Answer: What is the molecular geometry of the molecule XeF4?",
+    "answer": "Square planar",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "PHYSICS Short Answer: A 2 kilogram object is accelerated at 5 meters per second squared. What is the net force acting on the object in newtons?",
+    "answer": "10 or 10 newtons",
+    "type": "toss-up",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "PHYSICS Multiple Choice: Which of the following correctly states Heisenberg's uncertainty principle? W) \u0394E \u0394t \u2265 h/4\u03c0 X) \u0394x \u0394p \u2265 \u0127/2 Y) E = mc\u00b2 Z) F = ma",
+    "answer": "X",
+    "type": "toss-up",
+    "multiple_choice": true,
+    "choices": {
+      "W": "\u0394E \u0394t \u2265 h/4\u03c0",
+      "X": "\u0394x \u0394p \u2265 \u0127/2",
+      "Y": "E = mc\u00b2",
+      "Z": "F = ma"
+    }
+  },
+  {
+    "question": "PHYSICS Short Answer: What is the escape velocity from Earth's surface in kilometers per second, to the nearest whole number?",
+    "answer": "11 or 11 kilometers per second",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "PHYSICS Short Answer: In a circuit with a 12 volt battery and a 6 ohm resistor, what is the current in amperes?",
+    "answer": "2 or 2 amperes",
+    "type": "toss-up",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "PHYSICS Multiple Choice: Which particle mediates the electromagnetic force? W) Gluon X) W boson Y) Photon Z) Graviton",
+    "answer": "Y",
+    "type": "toss-up",
+    "multiple_choice": true,
+    "choices": {
+      "W": "Gluon",
+      "X": "W boson",
+      "Y": "Photon",
+      "Z": "Graviton"
+    }
+  },
+  {
+    "question": "PHYSICS Short Answer: What is the de Broglie wavelength equation?",
+    "answer": "lambda equals h over p or wavelength equals Planck's constant over momentum",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "PHYSICS Short Answer: What is the SI unit of magnetic flux?",
+    "answer": "Weber or Wb",
+    "type": "toss-up",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "PHYSICS Short Answer: According to special relativity, what happens to the mass of an object as it approaches the speed of light?",
+    "answer": "It increases or approaches infinity",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "PHYSICS Multiple Choice: Which phenomenon demonstrates the wave nature of light? W) Photoelectric effect X) Double-slit interference Y) Compton scattering Z) Blackbody radiation",
+    "answer": "X",
+    "type": "toss-up",
+    "multiple_choice": true,
+    "choices": {
+      "W": "Photoelectric effect",
+      "X": "Double-slit interference",
+      "Y": "Compton scattering",
+      "Z": "Blackbody radiation"
+    }
+  },
+  {
+    "question": "PHYSICS Short Answer: What is the moment of inertia of a solid sphere of mass M and radius R about its center?",
+    "answer": "2/5 MR squared or 0.4 MR squared",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "EARTH SCIENCE Short Answer: What is the name of the discontinuity that marks the boundary between Earth's mantle and core?",
+    "answer": "Gutenberg discontinuity",
+    "type": "toss-up",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "EARTH SCIENCE Multiple Choice: Which type of seismic wave cannot travel through liquids? W) P-waves X) S-waves Y) Love waves Z) Rayleigh waves",
+    "answer": "X",
+    "type": "toss-up",
+    "multiple_choice": true,
+    "choices": {
+      "W": "P-waves",
+      "X": "S-waves",
+      "Y": "Love waves",
+      "Z": "Rayleigh waves"
+    }
+  },
+  {
+    "question": "EARTH SCIENCE Short Answer: What is the term for the process by which oceanic crust sinks beneath continental crust at convergent boundaries?",
+    "answer": "Subduction",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "EARTH SCIENCE Short Answer: What mineral on the Mohs hardness scale has a hardness of 10?",
+    "answer": "Diamond",
+    "type": "toss-up",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "EARTH SCIENCE Multiple Choice: The Coriolis effect causes moving objects to deflect in which direction in the Northern Hemisphere? W) Left X) Right Y) Upward Z) Downward",
+    "answer": "X",
+    "type": "toss-up",
+    "multiple_choice": true,
+    "choices": {
+      "W": "Left",
+      "X": "Right",
+      "Y": "Upward",
+      "Z": "Downward"
+    }
+  },
+  {
+    "question": "EARTH SCIENCE Short Answer: What is the primary chemical composition of Earth's inner core?",
+    "answer": "Iron and nickel or Fe-Ni",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "EARTH SCIENCE Short Answer: What type of rock is formed from the cooling and solidification of magma or lava?",
+    "answer": "Igneous",
+    "type": "toss-up",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "EARTH SCIENCE Short Answer: What is the name of the supercontinent that existed approximately 300 million years ago?",
+    "answer": "Pangaea or Pangea",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "EARTH SCIENCE Multiple Choice: Which atmospheric layer contains the ozone layer? W) Troposphere X) Stratosphere Y) Mesosphere Z) Thermosphere",
+    "answer": "X",
+    "type": "toss-up",
+    "multiple_choice": true,
+    "choices": {
+      "W": "Troposphere",
+      "X": "Stratosphere",
+      "Y": "Mesosphere",
+      "Z": "Thermosphere"
+    }
+  },
+  {
+    "question": "EARTH SCIENCE Short Answer: What is the approximate age of Earth in billions of years?",
+    "answer": "4.5 or 4.6 billion years",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "MATH Short Answer: What is the derivative of sine x with respect to x?",
+    "answer": "cosine x or cos x",
+    "type": "toss-up",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "MATH Multiple Choice: Which of the following is equal to the integral of 1/x dx? W) ln|x| + C X) x\u00b2 + C Y) 1/x\u00b2 + C Z) e^x + C",
+    "answer": "W",
+    "type": "toss-up",
+    "multiple_choice": true,
+    "choices": {
+      "W": "ln|x| + C",
+      "X": "x\u00b2 + C",
+      "Y": "1/x\u00b2 + C",
+      "Z": "e^x + C"
+    }
+  },
+  {
+    "question": "MATH Short Answer: What is the value of e to 3 decimal places?",
+    "answer": "2.718",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "MATH Short Answer: Evaluate the limit as x approaches 0 of sin x over x.",
+    "answer": "1",
+    "type": "toss-up",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "MATH Multiple Choice: What is the determinant of a 2x2 matrix [[a,b],[c,d]]? W) ad - bc X) ac - bd Y) ab - cd Z) ad + bc",
+    "answer": "W",
+    "type": "toss-up",
+    "multiple_choice": true,
+    "choices": {
+      "W": "ad - bc",
+      "X": "ac - bd",
+      "Y": "ab - cd",
+      "Z": "ad + bc"
+    }
+  },
+  {
+    "question": "MATH Short Answer: What is the quadratic formula for solving ax\u00b2 + bx + c = 0?",
+    "answer": "x equals negative b plus or minus the square root of b squared minus 4ac all over 2a",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "MATH Short Answer: What is the sum of the interior angles of a pentagon in degrees?",
+    "answer": "540 or 540 degrees",
+    "type": "toss-up",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "MATH Short Answer: What is the factorial of 5?",
+    "answer": "120",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "MATH Multiple Choice: Which conic section is defined by the equation x\u00b2/a\u00b2 + y\u00b2/b\u00b2 = 1 where a \u2260 b? W) Circle X) Ellipse Y) Parabola Z) Hyperbola",
+    "answer": "X",
+    "type": "toss-up",
+    "multiple_choice": true,
+    "choices": {
+      "W": "Circle",
+      "X": "Ellipse",
+      "Y": "Parabola",
+      "Z": "Hyperbola"
+    }
+  },
+  {
+    "question": "MATH Short Answer: What is the Pythagorean identity relating sine and cosine?",
+    "answer": "sin\u00b2x + cos\u00b2x = 1 or sine squared plus cosine squared equals 1",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "ASTRONOMY Short Answer: What is the name of the region around a black hole from which nothing can escape?",
+    "answer": "Event horizon",
+    "type": "toss-up",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "ASTRONOMY Multiple Choice: Which spectral class represents the hottest stars? W) O X) A Y) G Z) M",
+    "answer": "W",
+    "type": "toss-up",
+    "multiple_choice": true,
+    "choices": {
+      "W": "O",
+      "X": "A",
+      "Y": "G",
+      "Z": "M"
+    }
+  },
+  {
+    "question": "ASTRONOMY Short Answer: What is the approximate speed of light in meters per second?",
+    "answer": "3 times 10 to the 8th or 300 million meters per second",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "ASTRONOMY Short Answer: What is the name of the telescope that provided the deepest image of the universe before the James Webb Space Telescope?",
+    "answer": "Hubble Space Telescope",
+    "type": "toss-up",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "ASTRONOMY Multiple Choice: Which fusion process powers the Sun? W) CNO cycle X) Triple-alpha process Y) Proton-proton chain Z) Carbon burning",
+    "answer": "Y",
+    "type": "toss-up",
+    "multiple_choice": true,
+    "choices": {
+      "W": "CNO cycle",
+      "X": "Triple-alpha process",
+      "Y": "Proton-proton chain",
+      "Z": "Carbon burning"
+    }
+  },
+  {
+    "question": "ASTRONOMY Short Answer: What is the Schwarzschild radius for an object of mass M? Give the equation.",
+    "answer": "2GM over c squared or r equals 2GM/c\u00b2",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "ASTRONOMY Short Answer: What is the name of the galaxy closest to the Milky Way?",
+    "answer": "Andromeda or M31",
+    "type": "toss-up",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "ASTRONOMY Short Answer: What type of supernova involves the thermonuclear explosion of a white dwarf?",
+    "answer": "Type Ia",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "ASTRONOMY Multiple Choice: What is the main component of the cosmic microwave background radiation? W) X-rays X) Gamma rays Y) Microwaves Z) Radio waves",
+    "answer": "Y",
+    "type": "toss-up",
+    "multiple_choice": true,
+    "choices": {
+      "W": "X-rays",
+      "X": "Gamma rays",
+      "Y": "Microwaves",
+      "Z": "Radio waves"
+    }
+  },
+  {
+    "question": "ASTRONOMY Short Answer: What is Hubble's Law relating to the expansion of the universe?",
+    "answer": "Velocity equals Hubble constant times distance or v = H0 times d",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "BIOLOGY Short Answer: What is the name of the process by which mRNA is synthesized from a DNA template?",
+    "answer": "Transcription",
+    "type": "toss-up",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "BIOLOGY Short Answer: What are the three stop codons in the genetic code?",
+    "answer": "UAA UAG UGA or amber ochre opal",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "BIOLOGY Multiple Choice: Which enzyme synthesizes mRNA during transcription in eukaryotes? W) RNA polymerase I X) RNA polymerase II Y) RNA polymerase III Z) DNA polymerase III",
+    "answer": "X",
+    "type": "toss-up",
+    "multiple_choice": true,
+    "choices": {
+      "W": "RNA polymerase I",
+      "X": "RNA polymerase II",
+      "Y": "RNA polymerase III",
+      "Z": "DNA polymerase III"
+    }
+  },
+  {
+    "question": "BIOLOGY Short Answer: What is the net ATP yield from one molecule of glucose during aerobic respiration?",
+    "answer": "30 to 32 or approximately 30 ATP",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "BIOLOGY Short Answer: What enzyme adds nucleotides to the 3' end of the growing DNA strand during replication?",
+    "answer": "DNA polymerase III or Pol III",
+    "type": "toss-up",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "BIOLOGY Short Answer: What is the chromosome number in human gametes?",
+    "answer": "23",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "BIOLOGY Multiple Choice: Which organ produces insulin in the human body? W) Liver X) Kidney Y) Pancreas Z) Spleen",
+    "answer": "Y",
+    "type": "toss-up",
+    "multiple_choice": true,
+    "choices": {
+      "W": "Liver",
+      "X": "Kidney",
+      "Y": "Pancreas",
+      "Z": "Spleen"
+    }
+  },
+  {
+    "question": "BIOLOGY Short Answer: What is the name of the semifluid matrix inside the mitochondrion where the citric acid cycle occurs?",
+    "answer": "Mitochondrial matrix",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "BIOLOGY Short Answer: What is the primary nitrogenous waste product in humans?",
+    "answer": "Urea",
+    "type": "toss-up",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "BIOLOGY Short Answer: What type of immunity involves the production of antibodies by B lymphocytes?",
+    "answer": "Humoral immunity or antibody-mediated immunity",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "CHEMISTRY Short Answer: What is Avogadro's number to 3 significant figures?",
+    "answer": "6.02 times 10 to the 23rd",
+    "type": "toss-up",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "CHEMISTRY Short Answer: What is the standard molar volume of an ideal gas at STP in liters?",
+    "answer": "22.4 liters",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "CHEMISTRY Multiple Choice: Which intermolecular force is the strongest? W) London dispersion X) Dipole-dipole Y) Hydrogen bonding Z) Ion-dipole",
+    "answer": "Z",
+    "type": "toss-up",
+    "multiple_choice": true,
+    "choices": {
+      "W": "London dispersion",
+      "X": "Dipole-dipole",
+      "Y": "Hydrogen bonding",
+      "Z": "Ion-dipole"
+    }
+  },
+  {
+    "question": "CHEMISTRY Short Answer: What is the coordination number of a face-centered cubic unit cell?",
+    "answer": "12",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "CHEMISTRY Short Answer: What is the name of the principle stating that electrons occupy orbitals of lowest energy first?",
+    "answer": "Aufbau principle",
+    "type": "toss-up",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "CHEMISTRY Short Answer: What is the value of the gas constant R in units of L\u00b7atm/(mol\u00b7K)?",
+    "answer": "0.0821 or 0.08206",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "CHEMISTRY Multiple Choice: Which process involves the gain of electrons? W) Oxidation X) Reduction Y) Combustion Z) Synthesis",
+    "answer": "X",
+    "type": "toss-up",
+    "multiple_choice": true,
+    "choices": {
+      "W": "Oxidation",
+      "X": "Reduction",
+      "Y": "Combustion",
+      "Z": "Synthesis"
+    }
+  },
+  {
+    "question": "CHEMISTRY Short Answer: What is the bond angle in a tetrahedral molecule in degrees?",
+    "answer": "109.5 degrees",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "CHEMISTRY Short Answer: What type of reaction involves the breaking of chemical bonds by the addition of water?",
+    "answer": "Hydrolysis",
+    "type": "toss-up",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "CHEMISTRY Short Answer: What is the oxidation state of nitrogen in the nitrate ion NO3-?",
+    "answer": "+5 or 5",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "PHYSICS Short Answer: What is the SI unit of power?",
+    "answer": "Watt or W",
+    "type": "toss-up",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "PHYSICS Short Answer: What is the work-energy theorem?",
+    "answer": "Work equals change in kinetic energy or W = delta KE",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "PHYSICS Multiple Choice: Which law states that the total momentum of a closed system is conserved? W) Newton's first law X) Newton's third law Y) Law of conservation of momentum Z) Law of universal gravitation",
+    "answer": "Y",
+    "type": "toss-up",
+    "multiple_choice": true,
+    "choices": {
+      "W": "Newton's first law",
+      "X": "Newton's third law",
+      "Y": "Law of conservation of momentum",
+      "Z": "Law of universal gravitation"
+    }
+  },
+  {
+    "question": "PHYSICS Short Answer: What is the formula for centripetal acceleration?",
+    "answer": "v squared over r or a = v\u00b2/r",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "PHYSICS Short Answer: What physical quantity is measured in tesla?",
+    "answer": "Magnetic field strength or magnetic flux density",
+    "type": "toss-up",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "PHYSICS Short Answer: What is the speed of sound in air at room temperature in meters per second, to the nearest whole number?",
+    "answer": "343 or 340 meters per second",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "PHYSICS Multiple Choice: Which quantity is NOT a vector? W) Velocity X) Acceleration Y) Force Z) Speed",
+    "answer": "Z",
+    "type": "toss-up",
+    "multiple_choice": true,
+    "choices": {
+      "W": "Velocity",
+      "X": "Acceleration",
+      "Y": "Force",
+      "Z": "Speed"
+    }
+  },
+  {
+    "question": "PHYSICS Short Answer: What is the period of a simple pendulum given by, where L is length and g is gravitational acceleration?",
+    "answer": "2 pi times the square root of L over g or T = 2\u03c0\u221a(L/g)",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "PHYSICS Short Answer: What is the efficiency of a Carnot engine operating between 400K and 300K?",
+    "answer": "25% or 0.25",
+    "type": "toss-up",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "PHYSICS Short Answer: What is Planck's constant in units of joule-seconds, to 2 significant figures?",
+    "answer": "6.6 times 10 to the -34 or 6.63 times 10 to the -34",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "EARTH SCIENCE Short Answer: What scale is used to measure the magnitude of earthquakes?",
+    "answer": "Richter scale or moment magnitude scale",
+    "type": "toss-up",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "EARTH SCIENCE Short Answer: What is the name of the boundary where two tectonic plates slide past each other horizontally?",
+    "answer": "Transform boundary or strike-slip fault",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "EARTH SCIENCE Multiple Choice: Which mineral is the most abundant in Earth's crust? W) Quartz X) Feldspar Y) Calcite Z) Mica",
+    "answer": "X",
+    "type": "toss-up",
+    "multiple_choice": true,
+    "choices": {
+      "W": "Quartz",
+      "X": "Feldspar",
+      "Y": "Calcite",
+      "Z": "Mica"
+    }
+  },
+  {
+    "question": "EARTH SCIENCE Short Answer: What is the temperature at which air becomes saturated and condensation begins called?",
+    "answer": "Dew point",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "EARTH SCIENCE Short Answer: What is the approximate percentage of oxygen in Earth's atmosphere?",
+    "answer": "21% or 21 percent",
+    "type": "toss-up",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "EARTH SCIENCE Short Answer: What is the name of the theory explaining continental drift and seafloor spreading?",
+    "answer": "Plate tectonics",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "EARTH SCIENCE Multiple Choice: Which type of volcano is characterized by gentle slopes and fluid lava? W) Shield volcano X) Composite volcano Y) Cinder cone Z) Caldera",
+    "answer": "W",
+    "type": "toss-up",
+    "multiple_choice": true,
+    "choices": {
+      "W": "Shield volcano",
+      "X": "Composite volcano",
+      "Y": "Cinder cone",
+      "Z": "Caldera"
+    }
+  },
+  {
+    "question": "EARTH SCIENCE Short Answer: What is the name of the ocean current that brings warm water from the Gulf of Mexico to the North Atlantic?",
+    "answer": "Gulf Stream",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "EARTH SCIENCE Short Answer: What type of metamorphism occurs due to contact with magma?",
+    "answer": "Contact metamorphism or thermal metamorphism",
+    "type": "toss-up",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "EARTH SCIENCE Short Answer: What is the salinity of ocean water in parts per thousand, approximately?",
+    "answer": "35 parts per thousand or 35 ppt",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "MATH Short Answer: What is the integral of e^x dx?",
+    "answer": "e^x + C or e to the x plus C",
+    "type": "toss-up",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "MATH Short Answer: What is the Taylor series expansion of e^x around x = 0?",
+    "answer": "sum of x to the n over n factorial or 1 + x + x\u00b2/2! + x\u00b3/3! + ...",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "MATH Multiple Choice: What is the range of the function y = sin(x)? W) All real numbers X) [-1, 1] Y) [0, 1] Z) [-\u03c0, \u03c0]",
+    "answer": "X",
+    "type": "toss-up",
+    "multiple_choice": true,
+    "choices": {
+      "W": "All real numbers",
+      "X": "[-1, 1]",
+      "Y": "[0, 1]",
+      "Z": "[-\u03c0, \u03c0]"
+    }
+  },
+  {
+    "question": "MATH Short Answer: What is the cross product of vectors i and j in standard Cartesian coordinates?",
+    "answer": "k",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "MATH Short Answer: What is the value of pi to 4 decimal places?",
+    "answer": "3.1416",
+    "type": "toss-up",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "MATH Short Answer: What is the binomial theorem expansion of (a + b)^n?",
+    "answer": "sum from k=0 to n of n choose k times a to the n-k times b to the k",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "MATH Multiple Choice: Which of the following sequences converges? W) 1, 2, 3, 4... X) 1, 1/2, 1/3, 1/4... Y) 1, -1, 1, -1... Z) 1, 2, 4, 8...",
+    "answer": "X",
+    "type": "toss-up",
+    "multiple_choice": true,
+    "choices": {
+      "W": "1, 2, 3, 4...",
+      "X": "1, 1/2, 1/3, 1/4...",
+      "Y": "1, -1, 1, -1...",
+      "Z": "1, 2, 4, 8..."
+    }
+  },
+  {
+    "question": "MATH Short Answer: What is the discriminant of the quadratic equation ax\u00b2 + bx + c = 0?",
+    "answer": "b\u00b2 - 4ac or b squared minus 4ac",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "MATH Short Answer: What is the slope-intercept form of a linear equation?",
+    "answer": "y = mx + b",
+    "type": "toss-up",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "MATH Short Answer: What is the formula for the area of a circle with radius r?",
+    "answer": "pi r squared or \u03c0r\u00b2",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "ASTRONOMY Short Answer: What is the astronomical unit defined as?",
+    "answer": "The average distance from Earth to the Sun or about 150 million kilometers",
+    "type": "toss-up",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "ASTRONOMY Short Answer: What phenomenon causes the apparent shift in wavelength due to relative motion between source and observer?",
+    "answer": "Doppler effect or Doppler shift",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "ASTRONOMY Multiple Choice: Which planet has the longest orbital period? W) Jupiter X) Saturn Y) Uranus Z) Neptune",
+    "answer": "Z",
+    "type": "toss-up",
+    "multiple_choice": true,
+    "choices": {
+      "W": "Jupiter",
+      "X": "Saturn",
+      "Y": "Uranus",
+      "Z": "Neptune"
+    }
+  },
+  {
+    "question": "ASTRONOMY Short Answer: What is the name of the boundary beyond which the Sun's solar wind is stopped by the interstellar medium?",
+    "answer": "Heliopause",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "ASTRONOMY Short Answer: What type of galaxy is the Milky Way?",
+    "answer": "Barred spiral galaxy",
+    "type": "toss-up",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "ASTRONOMY Short Answer: What is the name of the point in a planet's orbit closest to the Sun?",
+    "answer": "Perihelion",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "ASTRONOMY Multiple Choice: Which law states that planets sweep out equal areas in equal times? W) Kepler's first law X) Kepler's second law Y) Kepler's third law Z) Newton's law of gravitation",
+    "answer": "X",
+    "type": "toss-up",
+    "multiple_choice": true,
+    "choices": {
+      "W": "Kepler's first law",
+      "X": "Kepler's second law",
+      "Y": "Kepler's third law",
+      "Z": "Newton's law of gravitation"
+    }
+  },
+  {
+    "question": "ASTRONOMY Short Answer: What is the stellar remnant left after a supernova with a mass between 1.4 and 3 solar masses?",
+    "answer": "Neutron star",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "ASTRONOMY Short Answer: What is the name of the largest moon of Saturn?",
+    "answer": "Titan",
+    "type": "toss-up",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "ASTRONOMY Short Answer: What is the redshift parameter z equal to in terms of observed and emitted wavelengths?",
+    "answer": "lambda observed minus lambda emitted over lambda emitted or (\u03bb_obs - \u03bb_emit)/\u03bb_emit",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "CHEMISTRY Short Answer: How many grams of NaCl are in 2 liters of a 0.5 molar solution? The molar mass of NaCl is 58.5 g/mol.",
+    "answer": "58.5 grams",
+    "type": "toss-up",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "CHEMISTRY Short Answer: What is the pH of a solution with a hydrogen ion concentration of 1 times 10^-5 M?",
+    "answer": "5",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "PHYSICS Short Answer: A car accelerates from 0 to 30 meters per second in 10 seconds. What is the acceleration in meters per second squared?",
+    "answer": "3 or 3 meters per second squared",
+    "type": "toss-up",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "PHYSICS Short Answer: What is the kinetic energy of a 5 kilogram object moving at 6 meters per second in joules?",
+    "answer": "90 joules",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "MATH Short Answer: What is the derivative of x cubed plus 2x squared minus 5x plus 3 with respect to x?",
+    "answer": "3x\u00b2 + 4x - 5 or 3x squared plus 4x minus 5",
+    "type": "toss-up",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "MATH Short Answer: Evaluate the integral from 0 to 2 of 3x\u00b2 dx.",
+    "answer": "8",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "PHYSICS Short Answer: Two resistors of 4 ohms and 6 ohms are connected in parallel. What is the equivalent resistance in ohms?",
+    "answer": "2.4 ohms",
+    "type": "toss-up",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "PHYSICS Short Answer: What is the gravitational force between two 100 kilogram masses separated by 1 meter? Use G = 6.67 \u00d7 10^-11 N\u00b7m\u00b2/kg\u00b2.",
+    "answer": "6.67 times 10^-7 newtons or 6.67 \u00d7 10^-7 N",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "CHEMISTRY Short Answer: Balance the equation: C3H8 + O2 \u2192 CO2 + H2O. What is the coefficient for O2?",
+    "answer": "5",
+    "type": "toss-up",
+    "multiple_choice": false,
+    "choices": {}
+  },
+  {
+    "question": "CHEMISTRY Short Answer: What is the wavelength in nanometers of a photon with energy 3 eV? Use E = hc/\u03bb where h = 6.63\u00d710^-34 J\u00b7s, c = 3\u00d710^8 m/s, and 1 eV = 1.6\u00d710^-19 J.",
+    "answer": "413 nanometers or approximately 410 nm",
+    "type": "bonus",
+    "multiple_choice": false,
+    "choices": {}
+  }
+]
